@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+out/
+coverage/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE/editor specific
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.swm
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Optional lock files (ignore if using multiple package managers)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
